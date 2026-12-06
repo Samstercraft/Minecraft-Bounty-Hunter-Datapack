@@ -1,0 +1,2 @@
+give @s phantom_spawn_egg{display:{Name:'{"text":"Right-Click to set Event Spawnpoint","color":"blue","bold":false,"italic":false}'},admin:1b,EntityTag:{id:"minecraft:marker",Tags:["EVENTSPAWN"]}}
+tellraw @s {"text":"Use the spawn egg in your inventory to set the spawnpoint"}

@@ -1,0 +1,1 @@
+tellraw @s {"text":"Click to confirm starting the event","color":"green","bold":true,"italic":false,"clickEvent":{"action":"run_command","value":"/function randomhunt:event/start"}}

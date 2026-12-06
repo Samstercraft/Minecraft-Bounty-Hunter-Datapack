@@ -1,0 +1,7 @@
+{
+    "values": 
+    [
+        "randomhunt:loop",
+        "randomhunt:event/decrement-timer"
+    ]
+}

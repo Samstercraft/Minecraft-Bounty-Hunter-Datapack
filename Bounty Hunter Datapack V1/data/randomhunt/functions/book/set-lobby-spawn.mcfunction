@@ -1,0 +1,2 @@
+give @s turtle_spawn_egg{display:{Name:'{"text":"Right-Click to set Lobby Spawnpoint","color":"blue","bold":false,"italic":false}'},admin:1b,EntityTag:{id:"minecraft:marker",Tags:["LOBBYSPAWN"]}}
+tellraw @s {"text":"Use the spawn egg in your inventory to set the spawnpoint"}

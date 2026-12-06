@@ -1,0 +1,1 @@
+tellraw @s {"text":"Click to confirm ending the event early","color":"dark_red","bold":true,"italic":false,"clickEvent":{"action":"run_command","value":"/function randomhunt:event/end"}}
